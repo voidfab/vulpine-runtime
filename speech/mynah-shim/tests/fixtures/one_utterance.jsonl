@@ -1,0 +1,5 @@
+{"type":"delta","text":"Turn on","final":true,"lang":"en-US","t0":0,"t1":0.96,"language":"en-US","audio_seconds":0.96,"seq":0,"audio_s":0.96,"lag_ms":138}
+{"type":"delta","text":" the kitchen","final":true,"lang":"en-US","t0":0.96,"t1":1.28,"language":"en-US","audio_seconds":1.28,"seq":1,"audio_s":1.28,"lag_ms":141}
+{"type":"eou","t":1.62,"seq":2,"audio_s":1.6,"lag_ms":96}
+{"type":"delta","text":" lights.","final":true,"lang":"en-US","t0":1.28,"t1":1.92,"language":"en-US","audio_seconds":1.92,"seq":3,"audio_s":1.92,"lag_ms":152}
+{"type":"done","done":true,"lang":"en-US","language":"en-US","steps":7,"deltas":3,"lag_p50_ms":144,"lag_max_ms":152,"audio_seconds":2.08,"seq":4,"audio_s":2.08,"lag_ms":0}

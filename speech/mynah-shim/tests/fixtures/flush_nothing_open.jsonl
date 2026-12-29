@@ -1,0 +1,4 @@
+{"worker":{"type":"flush"}}
+{"type":"delta","text":"Hello","final":true,"lang":"en-US","t0":0,"t1":0.64,"language":"en-US","audio_seconds":0.64,"seq":0,"audio_s":0.64,"lag_ms":131}
+{"worker":{"type":"stop"}}
+{"worker":{"type":"flush"}}

@@ -1,0 +1,8 @@
+{"worker":{"type":"setlanguage","lang":"en"}}
+{"worker":{"type":"getstatus"}}
+{"worker":{"type":"ping"}}
+{"type":"error","code":"unknown_control","message":"expected {\"type\":\"finalize\"} or {\"type\":\"reset\"}"}
+{"type":"eou","t":0.4,"seq":0,"audio_s":0.64,"lag_ms":90}
+{"type":"delta","text":"Hello","final":true,"lang":"en-US","t0":0,"t1":0.64,"language":"en-US","audio_seconds":0.64,"seq":1,"audio_s":0.64,"lag_ms":131}
+{"type":"error","code":"audio_limit","message":"the stream reached --max-audio-seconds","seq":2,"audio_s":0,"lag_ms":0}
+{"type":"done","done":true,"lang":"en-US","language":"en-US","steps":2,"deltas":1,"lag_p50_ms":128,"lag_max_ms":131,"audio_seconds":0.64,"seq":3,"audio_s":0.64,"lag_ms":0}

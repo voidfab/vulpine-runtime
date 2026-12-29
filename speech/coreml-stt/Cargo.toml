@@ -1,0 +1,68 @@
+[package]
+name = "coreml_stt"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "CoreML runner for Parakeet TDT 0.6B v3 with the encoder on the Apple Neural Engine"
+
+[lib]
+name = "coreml_stt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vulpine-coreml-stt"
+path = "src/bin/vulpine_coreml_stt.rs"
+
+[dependencies]
+anyhow = "1"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Binary only: WAV I/O for the CLI. The library never reads files itself.
+hound = "3"
+# Spans on the window, its stages and the TDT decode. WITHOUT fastrace's `enable` feature: a library's
+# spans compile to nothing unless the application turns them on.
+fastrace = "=0.7.19"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = "0.6"
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", features = [
+  "NSArray",
+  "NSDictionary",
+  "NSEnumerator",
+  "NSError",
+  "NSString",
+  "NSURL",
+  "NSValue",
+] }
+objc2-core-ml = { version = "0.3", features = [
+  "block2",
+  "MLComputeDeviceProtocol",
+  "MLComputePlan",
+  "MLComputePlanDeviceUsage",
+  "MLCPUComputeDevice",
+  "MLDictionaryFeatureProvider",
+  "MLFeatureProvider",
+  "MLFeatureValue",
+  "MLGPUComputeDevice",
+  "MLModel",
+  "MLModelConfiguration",
+  "MLModelStructure",
+  "MLModelStructureProgram",
+  "MLModelStructureProgramBlock",
+  "MLModelStructureProgramFunction",
+  "MLModelStructureProgramOperation",
+  "MLMultiArray",
+  "MLNeuralEngineComputeDevice",
+] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+# The span capture the nesting and budget tests read (it turns fastrace on for the test build).
+vulpine_spans = { git = "https://github.com/voidfab/vulpine-protocol", rev = "7da6709e7d08f65b901571942a61c56ab07d63fe" }
+# best_effort, the calls whose failure is told and never raised (the crate has no dependencies).
+vulpine-helper-manifest = { git = "https://github.com/voidfab/vulpine-protocol", rev = "7da6709e7d08f65b901571942a61c56ab07d63fe" }

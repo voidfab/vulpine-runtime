@@ -1,0 +1,6 @@
+{"event_id":"event_flush0000000001","type":"input_audio_buffer.speech_started","audio_start_ms":120,"item_id":"item_flush0000000001"}
+{"event_id":"event_flush0000000002","type":"conversation.item.input_audio_transcription.delta","item_id":"item_flush0000000001","content_index":0,"delta":"Turn on"}
+{"worker":{"type":"flush"}}
+{"event_id":"event_flush0000000003","type":"input_audio_buffer.committed","previous_item_id":null,"item_id":"item_flush0000000001"}
+{"event_id":"event_flush0000000004","type":"conversation.item.input_audio_transcription.delta","item_id":"item_flush0000000001","content_index":0,"delta":" the lights"}
+{"event_id":"event_flush0000000005","type":"conversation.item.input_audio_transcription.completed","item_id":"item_flush0000000001","content_index":0,"transcript":"Turn on the lights.","usage":{"type":"duration","seconds":1.1}}

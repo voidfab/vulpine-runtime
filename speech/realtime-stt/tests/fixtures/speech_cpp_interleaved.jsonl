@@ -1,0 +1,10 @@
+{"event_id":"event_51aa07c3e2b9d4f6000001","type":"input_audio_buffer.speech_started","audio_start_ms":400,"item_id":"item_51aa07c3e2b9d4f6000000"}
+{"event_id":"event_51aa07c3e2b9d4f6000002","type":"conversation.item.input_audio_transcription.delta","item_id":"item_51aa07c3e2b9d4f6000000","content_index":0,"delta":"Pause"}
+{"event_id":"event_51aa07c3e2b9d4f6000003","type":"input_audio_buffer.speech_stopped","audio_end_ms":1020,"item_id":"item_51aa07c3e2b9d4f6000000"}
+{"event_id":"event_51aa07c3e2b9d4f6000004","type":"input_audio_buffer.committed","previous_item_id":null,"item_id":"item_51aa07c3e2b9d4f6000000"}
+{"event_id":"event_51aa07c3e2b9d4f6000006","type":"input_audio_buffer.speech_started","audio_start_ms":1540,"item_id":"item_51aa07c3e2b9d4f6000005"}
+{"event_id":"event_51aa07c3e2b9d4f6000007","type":"conversation.item.input_audio_transcription.completed","item_id":"item_51aa07c3e2b9d4f6000000","content_index":0,"transcript":"Pause.","usage":{"type":"duration","seconds":0.62},"stop":"complete"}
+{"event_id":"event_51aa07c3e2b9d4f6000008","type":"conversation.item.input_audio_transcription.delta","item_id":"item_51aa07c3e2b9d4f6000005","content_index":0,"delta":"the music"}
+{"event_id":"event_51aa07c3e2b9d4f6000009","type":"input_audio_buffer.speech_stopped","audio_end_ms":2300,"item_id":"item_51aa07c3e2b9d4f6000005"}
+{"event_id":"event_51aa07c3e2b9d4f600000a","type":"input_audio_buffer.committed","previous_item_id":"item_51aa07c3e2b9d4f6000000","item_id":"item_51aa07c3e2b9d4f6000005"}
+{"event_id":"event_51aa07c3e2b9d4f600000b","type":"conversation.item.input_audio_transcription.completed","item_id":"item_51aa07c3e2b9d4f6000005","content_index":0,"transcript":"The music.","usage":{"type":"duration","seconds":0.76},"stop":"complete"}

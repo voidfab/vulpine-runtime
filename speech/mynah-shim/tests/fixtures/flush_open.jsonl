@@ -1,0 +1,4 @@
+{"type":"delta","text":"Turn on","final":true,"lang":"en-US","t0":0,"t1":0.96,"language":"en-US","audio_seconds":0.96,"seq":0,"audio_s":0.96,"lag_ms":138}
+{"worker":{"type":"flush"}}
+{"type":"delta","text":" lights.","final":true,"lang":"en-US","t0":0.96,"t1":1.28,"language":"en-US","audio_seconds":1.28,"seq":1,"audio_s":1.28,"lag_ms":141}
+{"type":"done","done":true,"lang":"en-US","language":"en-US","steps":4,"deltas":2,"lag_p50_ms":140,"lag_max_ms":141,"audio_seconds":1.28,"seq":2,"audio_s":1.28,"lag_ms":0}

@@ -1,0 +1,6 @@
+{"event_id":"event_0c77e1d2a9b34f58000001","type":"conversation.item.input_audio_transcription.delta","item_id":"item_0c77e1d2a9b34f58000000","content_index":0,"delta":"What's"}
+{"event_id":"event_0c77e1d2a9b34f58000002","type":"input_audio_buffer.speech_started","audio_start_ms":220,"item_id":"item_0c77e1d2a9b34f58000000"}
+{"event_id":"event_0c77e1d2a9b34f58000003","type":"conversation.item.input_audio_transcription.delta","item_id":"item_0c77e1d2a9b34f58000000","content_index":0,"delta":" the time"}
+{"event_id":"event_0c77e1d2a9b34f58000004","type":"input_audio_buffer.speech_stopped","audio_end_ms":1310,"item_id":"item_0c77e1d2a9b34f58000000"}
+{"event_id":"event_0c77e1d2a9b34f58000005","type":"input_audio_buffer.committed","previous_item_id":null,"item_id":"item_0c77e1d2a9b34f58000000"}
+{"event_id":"event_0c77e1d2a9b34f58000006","type":"conversation.item.input_audio_transcription.completed","item_id":"item_0c77e1d2a9b34f58000000","content_index":0,"transcript":"What's the time?","usage":{"type":"duration","seconds":1.09},"stop":"complete"}

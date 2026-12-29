@@ -1,0 +1,6 @@
+{"event_id":"event_flush0000000041","type":"input_audio_buffer.speech_started","audio_start_ms":120,"item_id":"item_flush0000000041"}
+{"event_id":"event_flush0000000042","type":"conversation.item.input_audio_transcription.delta","item_id":"item_flush0000000041","content_index":0,"delta":"Lights"}
+{"worker":{"type":"flush"}}
+{"worker":{"type":"stop"}}
+{"event_id":"event_flush0000000043","type":"input_audio_buffer.committed","previous_item_id":null,"item_id":"item_flush0000000041"}
+{"event_id":"event_flush0000000044","type":"conversation.item.input_audio_transcription.completed","item_id":"item_flush0000000041","content_index":0,"transcript":"Lights off.","usage":{"type":"duration","seconds":0.8}}

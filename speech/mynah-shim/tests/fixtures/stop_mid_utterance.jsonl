@@ -1,0 +1,6 @@
+{"type":"delta","text":"Play","final":true,"lang":"en-US","t0":0,"t1":0.64,"language":"en-US","audio_seconds":0.64,"seq":0,"audio_s":0.64,"lag_ms":133}
+{"worker":{"type":"stop"}}
+{"type":"delta","text":" some","final":true,"lang":"en-US","t0":0.64,"t1":0.96,"language":"en-US","audio_seconds":0.96,"seq":1,"audio_s":0.96,"lag_ms":139}
+{"type":"delta","text":"Stop.","final":true,"lang":"en-US","t0":0,"t1":0.64,"language":"en-US","audio_seconds":0.64,"seq":2,"audio_s":0.64,"lag_ms":130}
+{"type":"eou","t":0.7,"seq":3,"audio_s":0.96,"lag_ms":91}
+{"type":"done","done":true,"lang":"en-US","language":"en-US","steps":3,"deltas":1,"lag_p50_ms":128,"lag_max_ms":130,"audio_seconds":0.96,"seq":4,"audio_s":0.96,"lag_ms":0}

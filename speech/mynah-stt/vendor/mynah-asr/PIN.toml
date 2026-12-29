@@ -1,0 +1,328 @@
+# The mynah-asr C library, vendored byte for byte from one zip of the upstream repository. build.rs hashes every
+# file below before it compiles anything and refuses a byte that differs: a change here is a new pin, written
+# from a new zip by the same rule, never an edit to a vendored file. Only the library's sources are here (no server,
+# CLI, Python, CUDA or Metal source; no model), with mynah's and ingot's MIT licenses.
+upstream = "https://github.com/mynah-org/mynah-asr"
+zip = "mynah-asr-main.zip"
+zip_sha256 = "13e6884f18e96c08f4f15d926b83241d33db433c6a2ffbae386ce7785367df2f"
+version = "0.9.1"
+
+[[file]]
+path = "LICENSE"
+sha256 = "a89495cec50b438199ffe5149bc1d5b3d40eca91d681f29e9212b0477f234152"
+bytes = 1078
+
+[[file]]
+path = "src/align.c"
+sha256 = "60f3c6333d50f091b95b00c108b4c5ff7437b4ac6b9ac9af890148a216dc0226"
+bytes = 4640
+
+[[file]]
+path = "src/align.h"
+sha256 = "c8f0f03c32ae2b77a8695a4bccaac0485d33a91185f6b309218a0e3989992bde"
+bytes = 1807
+
+[[file]]
+path = "src/audio.c"
+sha256 = "d0807cec123258104f81ed41bd7ec9dd734fdd9354d76b24b2c531a5ff054529"
+bytes = 4626
+
+[[file]]
+path = "src/audio.h"
+sha256 = "8f082bb9327d2970579a3c64c50ae66fba223d852ed76c6d1c139798381520e0"
+bytes = 906
+
+[[file]]
+path = "src/backend.c"
+sha256 = "a4c6210552c97a429475155e0159ffff99ae39918ee45b7f094d9cf34d454642"
+bytes = 15099
+
+[[file]]
+path = "src/backend.h"
+sha256 = "5957b1f1c1d69cb3bd9c251761c3098a72c8475832f3533367e35d9584d52fef"
+bytes = 5678
+
+[[file]]
+path = "src/decoder.c"
+sha256 = "a90c315c8d148ab992d9bdeea30337a482044c7a416eb6d1b7b6cfe9195928a9"
+bytes = 28216
+
+[[file]]
+path = "src/decoder.h"
+sha256 = "ac861acf2cc4d42d826e0b079bd0020565ba25452cb91c61a8eabd28d187066e"
+bytes = 4836
+
+[[file]]
+path = "src/decoder_aed.c"
+sha256 = "0a0c3a46711b4cf9c1a98862c7d19df502fb838bcb0d7737c8bbb9052da23408"
+bytes = 9786
+
+[[file]]
+path = "src/decoder_aed.h"
+sha256 = "b84dfaf2d49c4e64d64e15672dc19cacc675376c6504d493897732881cf89ed2"
+bytes = 2207
+
+[[file]]
+path = "src/decoder_ctc.c"
+sha256 = "4666d07cd1770a70bd31a5eb5cdd679d1667042da5ab9be6814b63c29fab0cfa"
+bytes = 2080
+
+[[file]]
+path = "src/decoder_ctc.h"
+sha256 = "d3b1848146581f6ead7fc57389181a9970c531d1ee2a0091794b011b9ce042d5"
+bytes = 1947
+
+[[file]]
+path = "src/dispatch.c"
+sha256 = "d5c1b2cdb757d20a23150f214a4354dbbc660888dd8ec5ca3cc8a48e13357d92"
+bytes = 25035
+
+[[file]]
+path = "src/dispatch.h"
+sha256 = "acb9d96a79b75da98ef116f140867b843941cc4dca162c87de90dfcb2c4ab705"
+bytes = 9618
+
+[[file]]
+path = "src/encoder.c"
+sha256 = "de079c2730cd5e747fa22f13b6d61f66186d3ddfe66d4da5323fcb11dfe384b3"
+bytes = 89443
+
+[[file]]
+path = "src/encoder.h"
+sha256 = "8c082ce7683a406702da7c9fcbafd6cadbf83e31cf571d26ede35ea19681e0f1"
+bytes = 15779
+
+[[file]]
+path = "src/engine.h"
+sha256 = "85f7bcbc04632588ce1d89fea2ee1bc5a3bf3c4d3064b058230bfbbe0dcff3ca"
+bytes = 1595
+
+[[file]]
+path = "src/features.c"
+sha256 = "a4b1ea625e59fd416dc4e660284209f41f3804f988c062e2efa34451607ece50"
+bytes = 11232
+
+[[file]]
+path = "src/features.h"
+sha256 = "e74d423cc5570aa51838af1c5e829b611403af1f015950dab26dac5152d770eb"
+bytes = 3488
+
+[[file]]
+path = "src/flags.c"
+sha256 = "8d89dbe44699f626ba699d23d3909c59889f77eeaeeab591a22b98dba3ecefe1"
+bytes = 21726
+
+[[file]]
+path = "src/flags.h"
+sha256 = "eef7c87b908b174f80a1d4794b8b73329c667650e38734aaa7365153a6e984aa"
+bytes = 5134
+
+[[file]]
+path = "src/kvcache.c"
+sha256 = "734c1fff92679038d5997bdb5fb1ab3d7c04509fbadabbde223492f7c7ed1f88"
+bytes = 7466
+
+[[file]]
+path = "src/kvcache.h"
+sha256 = "2c7416788428d43a11c5eabd6b5c42b633f3769224800c6f1719e350342275b4"
+bytes = 6011
+
+[[file]]
+path = "src/mynah_asr.c"
+sha256 = "ea980bebeeb2a358c2ee68a5347ebf45efd68a00f8004e8caa388f2925b770aa"
+bytes = 91969
+
+[[file]]
+path = "src/mynah_asr.h"
+sha256 = "0ef8a4bc663be7f17841677ebd635a9f678f87fab207af5d545a6f42b92ad35a"
+bytes = 19709
+
+[[file]]
+path = "src/qmat.c"
+sha256 = "f96d5bfa66a40dd15432facd34d75be67188f9c20f503059817fec51056c01a3"
+bytes = 72183
+
+[[file]]
+path = "src/qmat.h"
+sha256 = "ed3d7d52558dbc2a7499a0f414062cfba1b6749a8223b3b81714d815b685f4bd"
+bytes = 12423
+
+[[file]]
+path = "src/sgemm.c"
+sha256 = "8119d82979a8de57be3111960713f1a2e36cfe244e92d80a04a5e81354e1bd64"
+bytes = 67080
+
+[[file]]
+path = "src/sgemm.h"
+sha256 = "ec47f73d833cc22e9a359eba4a3fdc213696cb2a40370647bb7f3e6ea6fbeadd"
+bytes = 12713
+
+[[file]]
+path = "src/stwrite.c"
+sha256 = "15ab860688862c359e2299a9d9739946edf73cbfb77e50b1bc3a9781f6a7a6cf"
+bytes = 3847
+
+[[file]]
+path = "src/stwrite.h"
+sha256 = "099d2f15b4a4ef68d6911c04c16e9cae7a2158133e0caa4d9967a51f2c5bd950"
+bytes = 670
+
+[[file]]
+path = "src/subsampling.c"
+sha256 = "8e71f71446d03bd87d24bcce3222c52350427c4c5451245cbf163d5061da3c11"
+bytes = 21325
+
+[[file]]
+path = "src/subsampling.h"
+sha256 = "bf4b8c36b27fb11f5b275e9eef5ca0794c81e8474b850f46bc8a1af4c740c59d"
+bytes = 4246
+
+[[file]]
+path = "src/threads.c"
+sha256 = "e0467e1fc7f0f5cfacb8711f9dc25976aae8de28932c0772e8bfd323257c3e2f"
+bytes = 17467
+
+[[file]]
+path = "src/threads.h"
+sha256 = "50b74ebbe8610a99f96204e1c08f2d526d5e12c9790c717d4121a07352d0b148"
+bytes = 4570
+
+[[file]]
+path = "src/tokenizer.c"
+sha256 = "ed197e4800072bed0ef2b599b2bde7132a5291d689821e4cf878f361be9c26eb"
+bytes = 14121
+
+[[file]]
+path = "src/tokenizer.h"
+sha256 = "87b95c4d2e5d4cb3e7ac2f41b2e2b38ba6d5cfb28c7bbeaeeed743e799ba1de0"
+bytes = 5288
+
+[[file]]
+path = "src/vad.c"
+sha256 = "22e8e9141263bf3b67d0f95048797f3fced232bf3466894507312c3a9f346a10"
+bytes = 21735
+
+[[file]]
+path = "src/vad.h"
+sha256 = "dbf4533c0f767d45a0233aa573c4cb23fa0251be96b47d4b822cc443cabeb5de"
+bytes = 4323
+
+[[file]]
+path = "src/weights.c"
+sha256 = "3fe7d13110e78d01d19e541732a3af388923e0281d892eba8d59e3363f308975"
+bytes = 6089
+
+[[file]]
+path = "src/weights.h"
+sha256 = "0cf5f534b0a7396d5dec26cc5445cb09cc8abd352051de6c9ef642da03da460c"
+bytes = 1209
+
+[[file]]
+path = "third_party/ingot/LICENSE"
+sha256 = "a89495cec50b438199ffe5149bc1d5b3d40eca91d681f29e9212b0477f234152"
+bytes = 1078
+
+[[file]]
+path = "third_party/ingot/include/ingot/dtype.h"
+sha256 = "1c4f4883b4ae315ff470caa602004c39314efdef695f7f7f035727786ae4a18f"
+bytes = 4612
+
+[[file]]
+path = "third_party/ingot/include/ingot/gguf.h"
+sha256 = "ac32008ce32b0c7e54bf4a747610d73ed6a1ff51704f3131b974d024fe8ecce2"
+bytes = 6858
+
+[[file]]
+path = "third_party/ingot/include/ingot/quant.h"
+sha256 = "3e79a6d76a1acccad109a5552fed360a85debc5172797b32719b94b78495995d"
+bytes = 11297
+
+[[file]]
+path = "third_party/ingot/include/ingot/safetensors.h"
+sha256 = "aa2ffc62111e3fa83bc6b0621aeb1ee50050af2a4ef0650131608ad1aff9bd9a"
+bytes = 4915
+
+[[file]]
+path = "third_party/ingot/include/ingot/wfile.h"
+sha256 = "e63ecdb9a6e38a2f83af1a1065ce90404422d677a71e06ad9b8bf04e375a552a"
+bytes = 2981
+
+[[file]]
+path = "third_party/ingot/include/ingot/write.h"
+sha256 = "6519d5825d9234aabed68ea3a85e786c5cfdcfbebc56886be607278f60710fb9"
+bytes = 4180
+
+[[file]]
+path = "third_party/ingot/src/cpu.c"
+sha256 = "37114ce48770321fd74fb19ff434da4bc2654696e4360a994bf63088f43fdbd9"
+bytes = 8892
+
+[[file]]
+path = "third_party/ingot/src/dequant.c"
+sha256 = "f8390640878b191585ba850e70361962188b275d947c0f73d4d49b96b04d29dd"
+bytes = 28255
+
+[[file]]
+path = "third_party/ingot/src/dequant_iq.c"
+sha256 = "668f96c4c976ac8b79f446a606399b95e819fbb0793e05c288b7a1e1cce00b12"
+bytes = 19000
+
+[[file]]
+path = "third_party/ingot/src/dtype.c"
+sha256 = "6dfbdc09fb878efc73101616e5da7a7955a31080ca182be423fe820e7f9df9fa"
+bytes = 21902
+
+[[file]]
+path = "third_party/ingot/src/generic.c"
+sha256 = "99949761308275e1305dd6e7a0a5cae15a6fe00716251154e3952df054ffc09e"
+bytes = 7636
+
+[[file]]
+path = "third_party/ingot/src/gguf.c"
+sha256 = "79ddfb07a02a03636fced91fbdba3ad7ee3cf4c7e592678991afb754646cb7d7"
+bytes = 32516
+
+[[file]]
+path = "third_party/ingot/src/internal.h"
+sha256 = "9a728b8bd4160bb0c8d50943f4ab41010b4009026b38648bf9a10941e342c193"
+bytes = 6175
+
+[[file]]
+path = "third_party/ingot/src/iq_tables.inc"
+sha256 = "93998a1e2bc89aa16a50206259d3cbb4e0892bb1b57ebcfd6271d245136c71a4"
+bytes = 213667
+
+[[file]]
+path = "third_party/ingot/src/kernels.c"
+sha256 = "b2bf23b368e9be2639c8db303c07dde8602bc74d4199c7db82331a168bda698b"
+bytes = 132066
+
+[[file]]
+path = "third_party/ingot/src/quantize.c"
+sha256 = "821053e9c969c3c8d50d8af9ae5ac1e84fb833e086e25f1e4aebb9fb70b0bd38"
+bytes = 8131
+
+[[file]]
+path = "third_party/ingot/src/safetensors.c"
+sha256 = "afa98bb0d9959d88533b525b0c2f5dfd190c784f1127decf2704188577ec55a8"
+bytes = 30586
+
+[[file]]
+path = "third_party/ingot/src/wfile.c"
+sha256 = "cd29fdbce45bb558b986600923ab19530a2b9742847492776f7c87ad73dd8918"
+bytes = 5941
+
+[[file]]
+path = "third_party/ingot/src/write.c"
+sha256 = "43dbdd51c8160307766535d21bf64b754e6b662706c397c739cb4c763132a7a5"
+bytes = 19598
+
+[[file]]
+path = "vendor/cJSON.c"
+sha256 = "75c51de8fa40ac9d7a99319c6330719bd692eb81c0a869265f3d4c682533f9b9"
+bytes = 78800
+
+[[file]]
+path = "vendor/cJSON.h"
+sha256 = "0578cc29132912edbc88f83207a8fc76e5db3db0605497e909a9384ef3cc474b"
+bytes = 16193

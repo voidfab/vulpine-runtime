@@ -1,0 +1,6 @@
+{"type":"delta","text":"What's","final":true,"lang":"en-US","t0":0,"t1":0.64,"language":"en-US","audio_seconds":0.64,"seq":0,"audio_s":0.64,"lag_ms":135}
+{"worker_audio_ms":400}
+{"type":"delta","text":" the time","final":true,"lang":"en-US","t0":0.64,"t1":0.96,"language":"en-US","audio_seconds":0.96,"seq":1,"audio_s":0.96,"lag_ms":142}
+{"worker_audio_ms":900}
+{"type":"delta","text":"?","final":true,"lang":"en-US","t0":0.96,"t1":2.08,"language":"en-US","audio_seconds":2.08,"seq":2,"audio_s":2.08,"lag_ms":160}
+{"type":"done","done":true,"lang":"en-US","language":"en-US","steps":7,"deltas":3,"lag_p50_ms":144,"lag_max_ms":160,"audio_seconds":2.08,"seq":3,"audio_s":2.08,"lag_ms":0}

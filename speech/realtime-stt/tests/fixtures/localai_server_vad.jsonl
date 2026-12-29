@@ -1,0 +1,17 @@
+{"type":"session.created","event_id":"event_TODO","session":{"type":"realtime","id":"sess_3b0d8f0c5a6e4e1f9a2b7c4d1e0f2a3b","object":"realtime.session","model":"voice-pipeline","instructions":"","audio":{"input":{"turn_detection":{"type":"server_vad","threshold":0.5,"prefix_padding_ms":300,"silence_duration_ms":500,"create_response":true},"transcription":{"model":"whisper-1"}},"output":{"voice":"alloy"}}}}
+{"type":"session.updated","event_id":"event_TODO","session":{"type":"transcription","id":"sess_3b0d8f0c5a6e4e1f9a2b7c4d1e0f2a3b","object":"realtime.transcription_session","audio":{"input":{"transcription":{"model":"whisper-1","language":"en","prompt":""}}}}}
+{"type":"input_audio_buffer.speech_started","event_id":"event_TODO","audio_start_ms":5120,"item_id":""}
+{"type":"input_audio_buffer.speech_stopped","event_id":"event_TODO","audio_end_ms":6840,"item_id":""}
+{"type":"input_audio_buffer.committed","event_id":"event_TODO","item_id":"item_8c1f2e3d4a5b6c7d8e9f0a1b2c3d4e5f","previous_item_id":"TODO"}
+{"type":"conversation.item.input_audio_transcription.completed","event_id":"event_TODO","item_id":"item_8c1f2e3d4a5b6c7d8e9f0a1b2c3d4e5f","content_index":0,"transcript":" Is the front door locked?"}
+{"type":"input_audio_buffer.speech_started","event_id":"event_TODO","audio_start_ms":9300,"item_id":""}
+{"type":"input_audio_buffer.speech_stopped","event_id":"event_TODO","audio_end_ms":9700,"item_id":""}
+{"type":"input_audio_buffer.committed","event_id":"event_TODO","item_id":"item_0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d","previous_item_id":"TODO"}
+{"type":"conversation.item.input_audio_transcription.completed","event_id":"event_TODO","item_id":"item_0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d","content_index":0,"transcript":""}
+{"type":"input_audio_buffer.speech_started","event_id":"event_TODO","audio_start_ms":12000,"item_id":""}
+{"worker":{"type":"stop"}}
+{"type":"input_audio_buffer.cleared","event_id":""}
+{"type":"input_audio_buffer.speech_stopped","event_id":"event_TODO","audio_end_ms":12500,"item_id":""}
+{"type":"input_audio_buffer.committed","event_id":"event_TODO","item_id":"item_f0e1d2c3b4a5968778695a4b3c2d1e0f","previous_item_id":"TODO"}
+{"type":"conversation.item.input_audio_transcription.completed","event_id":"event_TODO","item_id":"item_f0e1d2c3b4a5968778695a4b3c2d1e0f","content_index":0,"transcript":"Cancel that."}
+{"type":"error","event_id":"event_TODO","error":{"message":"input_audio_buffer.commit in conjunction with VAD","type":"invalid_request_error","code":"not_implemented","param":"","event_id":""}}

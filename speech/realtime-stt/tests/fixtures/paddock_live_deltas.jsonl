@@ -1,0 +1,10 @@
+{"type":"session.created","event_id":"event_6d2f0a9e8b7c","session":{"id":"sess_6d2f0a9e8b7c","object":"realtime.transcription_session","type":"transcription","audio":{"input":{"format":{"type":"audio/pcm","rate":24000},"noise_reduction":null,"turn_detection":null,"transcription":{"model":"whisper-large-v3-turbo","language":null,"prompt":"","paddock_verbose":false,"paddock_final_revision":false}}}}}
+{"type":"input_audio_buffer.speech_started","event_id":"event_6d2f0a9e8b7d","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","audio_start_ms":880}
+{"type":"conversation.item.input_audio_transcription.delta","event_id":"event_6d2f0a9e8b7e","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","content_index":0,"delta":"Set a"}
+{"type":"conversation.item.input_audio_transcription.delta","event_id":"event_6d2f0a9e8b7f","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","content_index":0,"delta":" timer"}
+{"type":"input_audio_buffer.speech_stopped","event_id":"event_6d2f0a9e8b80","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","audio_end_ms":2760}
+{"type":"input_audio_buffer.committed","event_id":"event_6d2f0a9e8b81","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","previous_item_id":null}
+{"type":"input_audio_buffer.speech_started","event_id":"event_6d2f0a9e8b82","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","audio_start_ms":3400}
+{"type":"conversation.item.input_audio_transcription.completed","event_id":"event_6d2f0a9e8b83","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","content_index":0,"transcript":"Set a timer for ten minutes","paddock_revised":false,"usage":{"type":"duration","seconds":1.88},"paddock_audio_start_ms":880}
+{"type":"conversation.item.input_audio_transcription.delta","event_id":"event_6d2f0a9e8b84","item_id":"item_4f1c9b2e7d6a45c3b8e0f1a2d3c4b5a6","content_index":0,"delta":"Thanks"}
+{"type":"error","event_id":"event_6d2f0a9e8b85","error":{"type":"invalid_request_error","message":"unknown event type"}}

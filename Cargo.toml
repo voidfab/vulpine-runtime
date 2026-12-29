@@ -1,0 +1,27 @@
+# One workspace, one lock. `speech/apple-speech` is a single Swift file and not a member.
+[workspace]
+resolver = "2"
+members = [
+  "speech/wyoming-openai",
+  "speech/realtime-stt",
+  "speech/mynah-shim",
+  "speech/mynah-stt",
+  "speech/coreml-stt",
+]
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.91"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/voidfab/vulpine-runtime"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+try_err = "warn"
+unimplemented = "warn"
+unnecessary_safety_comment = "warn"
+unnecessary_safety_doc = "warn"

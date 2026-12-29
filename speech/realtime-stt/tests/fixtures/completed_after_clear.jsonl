@@ -1,0 +1,16 @@
+{"event_id":"event_b4e0f3a18c2d7765000001","type":"input_audio_buffer.speech_started","audio_start_ms":300,"item_id":"item_b4e0f3a18c2d7765000000"}
+{"event_id":"event_b4e0f3a18c2d7765000002","type":"conversation.item.input_audio_transcription.delta","item_id":"item_b4e0f3a18c2d7765000000","content_index":0,"delta":"Never mind"}
+{"event_id":"event_b4e0f3a18c2d7765000003","type":"input_audio_buffer.speech_stopped","audio_end_ms":1100,"item_id":"item_b4e0f3a18c2d7765000000"}
+{"event_id":"event_b4e0f3a18c2d7765000004","type":"input_audio_buffer.committed","previous_item_id":null,"item_id":"item_b4e0f3a18c2d7765000000"}
+{"worker":{"type":"stop"}}
+{"event_id":"event_b4e0f3a18c2d7765000005","type":"input_audio_buffer.cleared"}
+{"event_id":"event_b4e0f3a18c2d7765000006","type":"conversation.item.input_audio_transcription.completed","item_id":"item_b4e0f3a18c2d7765000000","content_index":0,"transcript":"Never mind.","usage":{"type":"duration","seconds":0.8},"stop":"complete"}
+{"event_id":"event_b4e0f3a18c2d7765000008","type":"input_audio_buffer.speech_started","audio_start_ms":2600,"item_id":"item_b4e0f3a18c2d7765000007"}
+{"event_id":"event_b4e0f3a18c2d7765000009","type":"conversation.item.input_audio_transcription.delta","item_id":"item_b4e0f3a18c2d7765000007","content_index":0,"delta":"Stop"}
+{"worker":{"type":"stop"}}
+{"event_id":"event_b4e0f3a18c2d776500000a","type":"input_audio_buffer.cleared"}
+{"event_id":"event_b4e0f3a18c2d776500000b","type":"conversation.item.input_audio_transcription.delta","item_id":"item_b4e0f3a18c2d7765000007","content_index":0,"delta":" the timer"}
+{"event_id":"event_b4e0f3a18c2d776500000d","type":"input_audio_buffer.speech_started","audio_start_ms":4100,"item_id":"item_b4e0f3a18c2d776500000c"}
+{"event_id":"event_b4e0f3a18c2d776500000e","type":"input_audio_buffer.speech_stopped","audio_end_ms":4900,"item_id":"item_b4e0f3a18c2d776500000c"}
+{"event_id":"event_b4e0f3a18c2d776500000f","type":"input_audio_buffer.committed","previous_item_id":"item_b4e0f3a18c2d7765000000","item_id":"item_b4e0f3a18c2d776500000c"}
+{"event_id":"event_b4e0f3a18c2d7765000010","type":"conversation.item.input_audio_transcription.completed","item_id":"item_b4e0f3a18c2d776500000c","content_index":0,"transcript":"Thanks.","usage":{"type":"duration","seconds":0.8},"stop":"complete"}

@@ -1,0 +1,4 @@
+# The vendored mynah-asr library is pinned byte for byte (vendor/mynah-asr/PIN.toml, checked by build.rs before every
+# build): never normalize or whitespace-check it.
+vendor/** -text -whitespace
+.gitattributes text whitespace
